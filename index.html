@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Pixel Prodigy</title>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>PIXEL PRODIGY</h1>
+            <p id="fileName">Upload any of your photos and let the magic happen.</p>
+        </div>
+        <div class="input-block">
+            <div class="input-file">
+                <label for="upload" class="upload_btn" title="upload only JPEG or PNG images">
+                    Upload Image
+                </label>
+                <input type="file" id="upload" class="submit_btn" accept="image/png, image/jpeg">
+                </div>
+            <div class="slider-group"> <div> <label for="pixel_input_slider">Pixel : <span id="pixel-value">100%</span></label>
+                    <input type="range" id="pixel_input_slider" min="1" max="100" value="50" class="pixel_slider">
+                </div>
+                <div> <label for="scale_input_slider">Scale : <span id="scale-value">100%</span></label>
+                    <input type="range" id="scale_input_slider" min="1" max="100" value="50" class="scale_slider">
+                </div>
+            </div>
+        </div>
+
+        <canvas id="canvas"></canvas>
+        <button id="save-btn">Save Image to Desktop</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
